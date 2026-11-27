@@ -52,8 +52,9 @@ The architecture includes:
 The diagram demonstrates the relationship between domain infrastructure, users, computers, and security groups.
 ## Screenshots
 ## Screenshots
+`
 
-![Screenshot](screenshots/pic1.png)
+![Screenshot](screenshots/pic1.png)`
 
 ## Security Concept – Principle of Least Privilege
 
