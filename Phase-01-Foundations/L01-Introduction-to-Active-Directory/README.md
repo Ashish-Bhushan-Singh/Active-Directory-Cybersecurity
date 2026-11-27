@@ -54,7 +54,7 @@ The diagram demonstrates the relationship between domain infrastructure, users, 
 ## Screenshots
 `
 
-![Screenshot](screenshots/pic1.png)`
+![Screenshot](screenshots/abc_technologies_ad_diagram.png)`
 
 ## Security Concept – Principle of Least Privilege
 
