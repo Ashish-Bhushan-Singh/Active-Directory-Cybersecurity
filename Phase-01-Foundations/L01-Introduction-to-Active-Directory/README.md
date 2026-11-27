@@ -50,7 +50,7 @@ The architecture includes:
 - DOMAIN ADMINS
 
 The diagram demonstrates the relationship between domain infrastructure, users, computers, and security groups.
-![Screenshot](abc_technologies_ad_diagram.png)
+![Active Directory Screenshot](../../../screenshots/abc_technologies_ad_diagram.png)
 ## Security Concept – Principle of Least Privilege
 
 Users should receive only the permissions necessary to perform their job responsibilities.
