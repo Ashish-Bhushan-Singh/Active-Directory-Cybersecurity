@@ -51,7 +51,6 @@ The architecture includes:
 
 The diagram demonstrates the relationship between domain infrastructure, users, computers, and security groups.
 ## Screenshots
-## Screenshots
 `
 
 ![Screenshot](screenshots/abc_technologies_ad_diagram.png)`
