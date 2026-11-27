@@ -77,14 +77,15 @@ Compromising a privileged account can create a much greater security risk, poten
 
 ## Evidence
 
-The architecture diagram will be added to this directory after final review.
+### Active Directory Architecture – ABC Technologies
 
-## Learning Status
+Created a conceptual Active Directory architecture diagram showing:
 
-- [x] L01 theory
-- [x] Knowledge checkpoint
-- [x] Initial architecture diagram
-- [ ] Final diagram review
-- [ ] Evidence uploaded
+- Domain Controller (DC01)
+- Domain (abc.local)
+- HR and Finance client computers
+- Employee and administrator accounts
+- Active Directory security groups
+- Principle of Least Privilege
 
-**Note:** This project is a conceptual learning exercise. The architecture has not yet been deployed as a real Active Directory environment.
+**Evidence:** `abc_technologies_ad_diagram.png`
