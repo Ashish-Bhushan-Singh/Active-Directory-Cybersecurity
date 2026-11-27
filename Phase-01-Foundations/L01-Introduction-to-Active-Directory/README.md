@@ -51,8 +51,10 @@ The architecture includes:
 
 The diagram demonstrates the relationship between domain infrastructure, users, computers, and security groups.
 ## Screenshots
+## Screenshots
 
-![Active Directory Diagram](../../../screenshots/abc_technologies_ad_diagram.png)
+![Screenshot](screenshots/pic1.png)
+
 ## Security Concept – Principle of Least Privilege
 
 Users should receive only the permissions necessary to perform their job responsibilities.
